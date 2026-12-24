@@ -66,6 +66,7 @@
   p{margin:0}
   a{color:var(--gold-deep)}
   .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  @media (max-width:720px){.wrap{padding:0 30px}}
 
   /* ---------- header ---------- */
   header{
@@ -155,7 +156,7 @@
     border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-size:.88rem;font-weight:500;color:var(--ink);
   }
   .chip svg{color:var(--gold-3)}
-  .hero-figure{position:relative}
+  .hero-figure{position:relative;width:min(72%,330px);margin-left:auto;margin-right:auto}
   .hero-figure img{
     width:100%;height:auto;display:block;border-radius:26px;box-shadow:var(--shadow);
     border:1px solid var(--line);aspect-ratio:4/5;object-fit:cover;
