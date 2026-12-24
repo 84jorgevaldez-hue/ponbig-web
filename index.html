@@ -55,6 +55,7 @@
     }
   }
   *{box-sizing:border-box}
+  html,body{overflow-x:clip}
   html{scroll-behavior:smooth}
   body{
     margin:0;background:var(--bg);color:var(--ink);
@@ -73,7 +74,7 @@
     backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
     border-bottom:1px solid var(--line);
   }
-  .bar{display:flex;align-items:center;gap:16px;padding:10px 0}
+  .bar{display:flex;align-items:center;gap:16px;padding:10px 0;flex-wrap:wrap}
   .brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink)}
   .brand svg{flex:none}
   .brand-text{display:flex;flex-direction:column;line-height:1}
@@ -116,7 +117,7 @@
   .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;padding:56px 0 64px}
   @media (max-width:860px){ .hero-grid{grid-template-columns:1fr;padding:36px 0 44px;gap:28px} }
   .status-pill{
-    display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line);
+    max-width:100%;display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line);
     background:var(--surface);border-radius:999px;padding:7px 14px 7px 10px;
     font-size:.86rem;font-weight:600;letter-spacing:.04em;color:var(--ink);
     box-shadow:var(--shadow);
@@ -160,7 +161,7 @@
     border:1px solid var(--line);aspect-ratio:4/5;object-fit:cover;
   }
   .hero-card{
-    position:absolute;left:14px;bottom:14px;right:14px;
+    position:static;margin-top:12px;
     background:color-mix(in srgb, var(--surface) 92%, transparent);
     backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:16px;padding:14px 16px;
   }
@@ -287,7 +288,7 @@
 
 <header>
   <div class="wrap bar">
-    <a class="brand" href="#top" aria-label="Ponbig — Premium Shopping">
+    <a class="brand notranslate" translate="no" href="#top" aria-label="Ponbig — Premium Shopping">
       <svg width="40" height="40" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6dc8d"/><stop offset=".5" stop-color="#d9ab2d"/><stop offset="1" stop-color="#b8860b"/></linearGradient></defs><path d="M17 15c0-5 3-8 7-8s7 3 7 8" fill="none" stroke="url(#lg1)" stroke-width="3.4" stroke-linecap="round"/><path fill-rule="evenodd" d="M10 16h28l-2.6 20.2A5 5 0 0 1 30.4 40H17.6a5 5 0 0 1-5-3.8L10 16Z M24 19.8a6.4 8.2 0 1 0 .001 16.4A6.4 8.2 0 0 0 24 19.8Z" fill="url(#lg1)"/></svg>
       <span class="brand-text"><span class="brand-name"><span class="pon">Pon</span><span class="big">big</span></span><span class="brand-tag">Premium Shopping</span></span>
     </a>
@@ -518,7 +519,7 @@
 
 <footer>
   <div class="wrap foot">
-    <a class="brand brand--footer" href="#top" aria-label="Ponbig — Premium Shopping">
+    <a class="brand brand--footer notranslate" translate="no" href="#top" aria-label="Ponbig — Premium Shopping">
       <svg width="32" height="32" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6dc8d"/><stop offset=".5" stop-color="#d9ab2d"/><stop offset="1" stop-color="#b8860b"/></linearGradient></defs><path d="M17 15c0-5 3-8 7-8s7 3 7 8" fill="none" stroke="url(#lg2)" stroke-width="3.4" stroke-linecap="round"/><path fill-rule="evenodd" d="M10 16h28l-2.6 20.2A5 5 0 0 1 30.4 40H17.6a5 5 0 0 1-5-3.8L10 16Z M24 19.8a6.4 8.2 0 1 0 .001 16.4A6.4 8.2 0 0 0 24 19.8Z" fill="url(#lg2)"/></svg>
       <span class="brand-text"><span class="brand-name"><span class="pon">Pon</span><span class="big">big</span></span><span class="brand-tag">Premium Shopping</span></span>
     </a>
